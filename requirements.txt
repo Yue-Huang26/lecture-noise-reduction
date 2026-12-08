@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+pesq
+pystoi
+torch
+torchaudio
+deepfilternet==0.5.6
